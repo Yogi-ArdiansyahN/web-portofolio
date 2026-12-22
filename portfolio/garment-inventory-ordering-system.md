@@ -2,39 +2,47 @@
 title: "Garment Inventory & Ordering System (SIPG)"
 title_id: "Sistem Inventaris & Pemesanan Garmen (SIPG)"
 role: "Fullstack Web Dev"
-scope: "Master tables and payments in server-side DataTables"
-scope_id: "Tabel master dan pembayaran pada DataTables server-side"
+scope: "Inventory tables, partner API, and sales search"
+scope_id: "Tabel inventaris, API mitra, dan pencarian penjualan"
 experience: "PT. Mobilus Interactive"
-platform: ["Web App"]
+platform: ["Web App", "Mobile App"]
 featured: true
 displayOrder: 4
-tech_stack: ["PHP", "CodeIgniter", "MySQL", "jQuery", "Git"]
+tech_stack: ["PHP", "CodeIgniter", "MySQL", "jQuery", "Java", "Git"]
 ---
 
 ## Overview
-Unifies raw material stock, finished goods, ordering, shipping, returns, and payments in one internal system for garment operations. The system also provides an API for sales and partner integrations.
+A web and Android system for garment operations, including raw materials, finished goods, orders, shipping, returns, and payments. The system also provides an API for partner transactions.
 
 ## Problem
-Client-side tables and repeated queries made large master and payment lists slow and hard to keep in sync with partner APIs.
+* Large inventory, order, payment, and master-data lists need server-side processing.
+* Repeated transaction queries can slow down the partner API.
+* Sales records need to be searchable by shipment tracking number on mobile.
 
 ## My Contributions
-* Converted the master and payment tables from client-side processing to server-side DataTables with newest-first sorting and server-side search.
-* Removed N+1 queries in the partner API by fetching transactions once and grouping them by type and reference.
-* Handled reverts and reapplication of API fixes during adjustment.
+* Converted inventory, vendor material stock, order, payment, and master-data tables to server-side DataTables.
+* Added newest-first sorting and corrected the response format for material master tables.
+* Reduced repeated queries in the partner API by fetching transactions together and grouping them by type and reference.
+* Added tracking numbers to sales lists and implemented tracking-number search for online and offline store sales on Android.
+* Grouped master-data navigation into a single sidebar dropdown.
 
 ## Technical Highlights
-Server-side DataTables replaced client-side processing for the master and payment tables. The N+1 fix fetches transactions in one pass, then groups them by type and reference.
+CodeIgniter controllers provide server-side data for DataTables. The partner API fetches related transactions in one query and groups them by type and reference. The Java-based Android sales interface supports tracking-number search.
 
 ## Ringkasan
-Menyatukan stok bahan baku, barang jadi, pemesanan, pengiriman, pengembalian, dan pembayaran dalam satu sistem internal untuk operasi garmen. Sistem ini juga menyediakan API untuk penjualan dan integrasi mitra.
+Sistem web dan Android untuk operasi garmen yang mencakup bahan baku, barang jadi, pesanan, pengiriman, retur, dan pembayaran. Sistem juga menyediakan API untuk transaksi mitra.
 
 ## Masalah
-Tabel sisi klien dan kueri berulang membuat daftar master dan pembayaran besar menjadi lambat dan sulit disinkronkan dengan API mitra.
+* Daftar inventaris, pesanan, pembayaran, dan data master yang besar membutuhkan pemrosesan di server.
+* Kueri transaksi yang berulang dapat memperlambat API mitra.
+* Catatan penjualan perlu dapat dicari berdasarkan nomor resi di aplikasi mobile.
 
 ## Kontribusi Saya
-* Mengonversi tabel master dan pembayaran dari pemrosesan sisi klien ke DataTables server-side dengan urutan terbaru lebih dulu dan pencarian di server.
-* Menghilangkan kueri N+1 pada API mitra dengan mengambil transaksi sekali lalu mengelompokkannya berdasarkan jenis dan referensi.
-* Menangani pembatalan dan penerapan ulang perbaikan API saat penyesuaian.
+* Mengonversi tabel inventaris, stok bahan vendor, pesanan, pembayaran, dan data master ke DataTables server-side.
+* Menambahkan urutan data terbaru lebih dulu dan memperbaiki format respons pada tabel master bahan.
+* Mengurangi kueri berulang pada API mitra dengan mengambil transaksi sekaligus dan mengelompokkannya berdasarkan jenis serta referensi.
+* Menambahkan nomor resi pada daftar penjualan dan pencarian berdasarkan nomor resi untuk penjualan toko online dan offline di Android.
+* Mengelompokkan navigasi data master dalam satu dropdown sidebar.
 
 ## Sorotan Teknis
-DataTables server-side menggantikan pemrosesan sisi klien pada tabel master dan pembayaran. Perbaikan N+1 mengambil transaksi dalam satu proses, lalu mengelompokkannya berdasarkan jenis dan referensi.
+Controller CodeIgniter menyediakan data server-side untuk DataTables. API mitra mengambil transaksi terkait dalam satu kueri dan mengelompokkannya berdasarkan jenis serta referensi. Antarmuka penjualan Android berbasis Java mendukung pencarian nomor resi.
