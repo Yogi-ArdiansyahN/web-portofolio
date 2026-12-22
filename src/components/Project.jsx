@@ -122,8 +122,6 @@ export default function Project({ entries = [], language, t }) {
   const dialogRef = useRef(null);
   const triggerRef = useRef(null);
   const activeEntry = entries.find((entry) => entry.slug === activeSlug);
-  const featuredEntries = entries.filter((entry) => entry.featured);
-  const otherEntries = entries.filter((entry) => !entry.featured);
 
   useEffect(() => {
     const dialog = dialogRef.current;
@@ -155,21 +153,14 @@ export default function Project({ entries = [], language, t }) {
     return (
       <article
         key={entry.slug}
-        className={`flex min-w-0 flex-col border bg-surface p-5 transition-colors ${
-          entry.featured ? "border-ink" : "border-ink/20 hover:border-ink"
-        }`}
+        className="flex min-w-0 flex-col border border-ink/20 bg-surface p-5 transition-colors hover:border-ink"
       >
         <div className="flex items-center justify-between gap-2">
           <span className="text-xs font-bold text-ink">{number}</span>
-          {entry.featured && (
-            <span className="text-[10px] font-bold uppercase tracking-wide text-ink">
-              {t.project.featuredLabel}
-            </span>
-          )}
         </div>
-        <h3 className="mt-3 text-lg font-bold text-balance">
+        <h2 className="mt-3 text-lg font-bold text-balance">
           {localized(entry.title, language)}
-        </h3>
+        </h2>
         <p className="mt-1 text-xs text-muted">
           {t.project.contributionLabel} {localized(entry.scope, language)}
         </p>
@@ -205,27 +196,9 @@ export default function Project({ entries = [], language, t }) {
         {t.project.workflowNote}
       </p>
 
-      {featuredEntries.length > 0 && (
-        <section aria-labelledby="featured-heading" className="mt-10">
-          <h2 id="featured-heading" className="border-b border-ink/20 pb-3 text-lg font-bold">
-            {t.project.featuredHeading}
-          </h2>
-          <div className="mt-5 grid gap-4 sm:grid-cols-2 lg:gap-5">
-            {featuredEntries.map(renderCard)}
-          </div>
-        </section>
-      )}
-
-      {otherEntries.length > 0 && (
-        <section aria-labelledby="other-projects-heading" className="mt-10">
-          <h2 id="other-projects-heading" className="border-b border-ink/20 pb-3 text-lg font-bold">
-            {t.project.otherHeading}
-          </h2>
-          <div className="mt-5 grid gap-4 sm:grid-cols-2 lg:gap-5">
-            {otherEntries.map(renderCard)}
-          </div>
-        </section>
-      )}
+      <div className="mt-10 grid gap-4 sm:grid-cols-2 lg:gap-5">
+        {entries.map(renderCard)}
+      </div>
 
       <dialog
         ref={dialogRef}

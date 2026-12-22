@@ -57,9 +57,6 @@ export const copy = {
         "karena beberapa sistem bersifat internal atau terkait klien. Saya memfokuskan penjelasan pada fungsi sistem, alur yang saya kerjakan, dan teknologi yang dipakai, tanpa menampilkan nama produk atau identitas klien.",
       workflowNote:
         "AI-assisted tools dipakai untuk scaffolding, pengujian, dan iterasi tata letak. Logika akses, pemodelan data, perubahan kueri, dan alur bisnis saya tinjau langsung.",
-      featuredHeading: "Proyek Unggulan",
-      otherHeading: "Proyek Lainnya",
-      featuredLabel: "Unggulan",
       contributionLabel: "Kontribusi:",
       detailsLabel: "Detail teknis",
       close: "Tutup",
@@ -128,9 +125,6 @@ export const copy = {
         "because some systems are internal or client-specific. I focus on describing the system function, the workflows I worked on, and the technologies used, without exposing product names or client identities.",
       workflowNote:
         "AI-assisted tools were used for scaffolding, tests, and layout iterations. I reviewed access logic, data modeling, query changes, and business flows directly.",
-      featuredHeading: "Featured Projects",
-      otherHeading: "Other Projects",
-      featuredLabel: "Featured",
       contributionLabel: "Contribution:",
       detailsLabel: "Technical details",
       close: "Close",
