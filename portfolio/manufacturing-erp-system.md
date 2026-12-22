@@ -2,45 +2,51 @@
 title: "Manufacturing ERP System (SEM)"
 title_id: "Sistem ERP Manufaktur (SEM)"
 role: "Fullstack Web Dev"
-scope: "Supplier portal, procurement review, master data, and inventory enhancements"
-scope_id: "Portal pemasok, review pengadaan, data master, dan peningkatan inventaris"
+scope: "Supplier portal, procurement, inventory, document integration, and E2E testing"
+scope_id: "Portal pemasok, pengadaan, inventaris, integrasi dokumen, dan pengujian E2E"
 experience: "PT. Mobilus Interactive"
 platform: ["Web App"]
 tech_stack: ["TypeScript", "Angular", "RxJS", "Playwright", "Java", "Spring Boot", "MySQL", "Bootstrap", "Git"]
 ---
 
 ## Overview
-Supports manufacturing operations through procurement, inventory, bill of materials, production, and vendor portal modules. The system includes automated tests to keep critical flows stable when the frontend changes.
+An ERP system supporting manufacturing operations through procurement, inventory, bill of materials, production, and supplier portal modules.
 
 ## Problem
-Frontend changes could break critical flows, so the E2E suite had to follow the module structure.
+* Supplier registration requires a coordinated review and account activation process.
+* Supplier and inventory interfaces need to connect to backend services.
+* Supporting documents need to be managed and accessed across multiple modules.
+* Frontend changes can leave business-flow tests out of sync.
 
 ## My Contributions
-* Built ERP modules in the Angular frontend for currency and exchange rate master data, data search, and HTTP response handling.
-* Designed Playwright E2E flows with fixtures and mock data for authentication, the supplier portal, Bill of Materials, and quality control reports.
-* Kept E2E tests in sync with frontend structure changes so critical flows could still be re-run.
-* Built the supplier self-service portal: email or user ID login, registration for domestic and overseas suppliers, and a profile covering basic info, contacts, addresses, documents, multiple bank accounts, and product/service categories.
-* Implemented the procurement review and account activation workflow, including a return-to-maker amendment mode and 30-day activation token expiry.
-* Added RIC master data management and RIC validation during supplier registration.
-* Extended inventory and procurement modules with searchable item lookup, location-aware summary cards, and in-browser attachment preview and download.
+* Built registration and profile workflows for domestic and overseas suppliers, including contacts, addresses, documents, bank accounts, and product or service categories.
+* Developed RIC management and validation, procurement review, registration amendments, and supplier account activation.
+* Integrated supplier authentication, account recovery, and profile updates across the Angular frontend and Spring Boot backend.
+* Developed item search and inventory summaries that update with selected filters.
+* Integrated Alfresco attachment upload, preview, and access across ERP modules.
+* Designed and maintained Playwright E2E tests with fixtures and mock data for authentication, the supplier portal, bill of materials, and quality control reports.
+* Built frontend features for currency and exchange rate master data, search, and HTTP response handling.
 
 ## Technical Highlights
-Fixtures are separated from specs so each module owns its Playwright E2E flows. Business flows were mapped manually before writing the tests. Supplier portal flows span an Angular frontend and a Spring Boot backend, with profile data, bank accounts, and categories synchronized through master APIs.
+The Angular frontend connects to Spring Boot services for supplier and inventory workflows. Alfresco integration supports attachment management across modules, while Playwright provides repeatable business-flow tests.
 
 ## Ringkasan
-Mendukung operasi manufaktur melalui modul pengadaan, inventaris, bill of materials, produksi, dan portal vendor. Sistem mencakup pengujian otomatis untuk menjaga alur penting tetap stabil saat frontend berubah.
+Sistem ERP untuk mendukung operasi manufaktur melalui modul pengadaan, inventaris, bill of materials, produksi, dan portal pemasok.
 
 ## Masalah
-Perubahan frontend dapat merusak alur penting, sehingga rangkaian E2E harus mengikuti struktur modul.
+* Registrasi pemasok membutuhkan alur review dan aktivasi akun yang terkoordinasi.
+* Data pada antarmuka pemasok dan inventaris perlu terhubung dengan layanan backend.
+* Dokumen pendukung perlu dikelola dan diakses melalui berbagai modul.
+* Perubahan frontend dapat membuat pengujian alur bisnis tidak lagi sesuai.
 
 ## Kontribusi Saya
-* Membangun modul ERP di frontend Angular untuk data master mata uang dan kurs, pencarian data, serta penanganan respons HTTP.
-* Merancang alur E2E Playwright dengan fixture dan data tiruan untuk autentikasi, portal pemasok, Bill of Materials, dan laporan kendali mutu.
-* Menjaga E2E tetap sinkron dengan perubahan struktur frontend agar alur penting dapat dijalankan ulang.
-* Membangun portal mandiri pemasok: login dengan email atau user ID, registrasi pemasok domestik dan luar negeri, serta profil berisi info dasar, kontak, alamat, dokumen, multi rekening bank, dan kategori produk/jasa.
-* Menerapkan alur review pengadaan dan aktivasi akun, termasuk mode amendment return-to-maker dan masa berlaku token aktivasi 30 hari.
-* Menambahkan pengelolaan data master RIC dan validasi RIC saat registrasi pemasok.
-* Memperluas modul inventaris dan pengadaan dengan pencarian item, summary card dinamis per lokasi, serta preview dan unduh lampiran di browser.
+* Membangun alur registrasi dan profil pemasok domestik maupun luar negeri, termasuk kontak, alamat, dokumen, rekening bank, serta kategori produk atau jasa.
+* Mengembangkan pengelolaan dan validasi RIC, review pengadaan, perbaikan data registrasi, serta aktivasi akun pemasok.
+* Mengintegrasikan autentikasi, pemulihan akun, dan pembaruan profil pemasok antara frontend Angular dan backend Spring Boot.
+* Mengembangkan pencarian item dan ringkasan inventaris yang diperbarui sesuai filter.
+* Mengintegrasikan unggah, preview, dan akses lampiran Alfresco pada beberapa modul ERP.
+* Merancang dan memelihara pengujian Playwright E2E dengan fixture dan data tiruan untuk autentikasi, portal pemasok, bill of materials, dan laporan kendali mutu.
+* Membangun fitur frontend untuk data master mata uang dan kurs, pencarian, serta penanganan respons HTTP.
 
 ## Sorotan Teknis
-Fixture dipisahkan dari spesifikasi sehingga setiap modul memiliki alur E2E Playwright sendiri. Alur bisnis dipetakan secara manual sebelum pengujian ditulis. Alur portal pemasok membentang di frontend Angular dan backend Spring Boot, dengan data profil, rekening bank, dan kategori disinkronkan melalui API master.
+Frontend Angular terhubung dengan layanan Spring Boot untuk alur pemasok dan inventaris. Integrasi Alfresco mendukung pengelolaan lampiran lintas modul, sedangkan Playwright digunakan untuk menjalankan ulang pengujian alur bisnis.

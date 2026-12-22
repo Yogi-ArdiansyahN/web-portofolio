@@ -79,6 +79,10 @@ function parseEntry(path, raw) {
       en: section("Problem"),
       id: section("Masalah"),
     },
+    problemBullets: {
+      en: bullets("Problem"),
+      id: bullets("Masalah"),
+    },
     bullets: {
       en: bullets("My Contributions"),
       id: bullets("Kontribusi Saya"),

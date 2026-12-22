@@ -36,9 +36,17 @@ function DetailContent({ entry, language, t }) {
       <p className="mt-4 text-xs font-bold uppercase tracking-wide text-ink">
         {t.project.problemLabel}
       </p>
-      <p className="mt-1 text-sm leading-relaxed text-muted">
-        {localized(entry.problem, language)}
-      </p>
+      {entry.problemBullets[language].length ? (
+        <ul className="mt-1 list-disc space-y-1 pl-4 text-sm leading-relaxed text-muted">
+          {entry.problemBullets[language].map((problem) => (
+            <li key={problem}>{problem}</li>
+          ))}
+        </ul>
+      ) : (
+        <p className="mt-1 text-sm leading-relaxed text-muted">
+          {localized(entry.problem, language)}
+        </p>
+      )}
 
       <p className="mt-4 text-xs font-bold uppercase tracking-wide text-ink">
         {t.project.contributionSectionLabel}
