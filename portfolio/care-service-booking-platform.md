@@ -2,37 +2,45 @@
 title: "Care Service Booking Platform (PLP)"
 title_id: "Platform Pemesanan Layanan Perawatan (PLP)"
 role: "Fullstack Web Dev"
-scope: "Booking flow, booking sessions, payments, and reviews"
-scope_id: "Alur pemesanan, sesi pemesanan, pembayaran, dan ulasan"
+scope: "Booking flow, service catalog, and responsive interfaces"
+scope_id: "Alur pemesanan, katalog layanan, dan antarmuka responsif"
 experience: "PT. Mobilus Interactive"
 platform: ["Web App", "Mobile App"]
 tech_stack: ["PHP", "Laravel", "React Native", "MySQL", "Git"]
 ---
 
 ## Overview
-Connects families with home caregivers through search, booking, payment, and service reviews. The system consists of a customer portal, an operations console, and a mobile app for caregivers to manage schedules and earnings.
+A care-service platform that connects families with caregivers through service search, booking, payment, and reviews. It includes a customer portal, an operations console, and a mobile app for caregivers.
 
 ## Problem
-A static service list and layout changes around the visual refresh made the booking flow harder to maintain.
+* Customers need a service list that reflects data managed by the platform.
+* The booking flow needs to carry information from service selection through payment and review.
+* Customer and administrator pages need to remain usable on smaller screens.
 
 ## My Contributions
-* Built the booking flow from service search and caregiver selection through saved booking sessions, payment confirmation, and reviews.
-* Replaced the static service list with a dynamic dropdown from the database and added a trust section before the service catalog.
-* Tidied up responsive CSS and components so the visual identity update did not disrupt the booking flow.
+* Developed the booking flow from service search and caregiver selection through saved booking sessions, payment confirmation, and reviews.
+* Restored the service dropdown so available options are loaded from the database.
+* Improved the booking search form and the presentation of booking details.
+* Updated service cards and booking controls during the visual refresh.
+* Improved mobile layouts for the customer service catalog and administrator dashboard.
 
 ## Technical Highlights
-Component cleanup and manual review of responsive changes kept the booking flow intact during the visual refresh.
+The Laravel customer portal loads service options from the database and supports the booking flow. Responsive layout changes cover the service catalog, booking pages, and administrator dashboard.
 
 ## Ringkasan
-Menghubungkan keluarga dengan perawat rumahan melalui pencarian, pemesanan, pembayaran, dan ulasan layanan. Sistem terdiri dari portal pelanggan, konsol operasional, dan aplikasi seluler bagi perawat untuk mengelola jadwal serta pendapatan.
+Platform layanan perawatan yang menghubungkan keluarga dengan caregiver melalui pencarian layanan, pemesanan, pembayaran, dan ulasan. Sistem mencakup portal pelanggan, konsol operasional, dan aplikasi mobile untuk caregiver.
 
 ## Masalah
-Daftar layanan statis dan perubahan tata letak saat penyegaran visual membuat alur pemesanan lebih sulit dipelihara.
+* Pelanggan membutuhkan daftar layanan yang mengikuti data yang dikelola dalam sistem.
+* Alur pemesanan perlu membawa informasi dari pemilihan layanan hingga pembayaran dan ulasan.
+* Halaman pelanggan dan admin perlu tetap dapat digunakan pada layar yang lebih kecil.
 
 ## Kontribusi Saya
-* Membangun alur pemesanan dari pencarian layanan dan pemilihan perawat hingga sesi pemesanan tersimpan, konfirmasi pembayaran, dan ulasan.
-* Mengganti daftar layanan statis dengan dropdown dinamis dari basis data dan menambahkan bagian kepercayaan sebelum katalog layanan.
-* Merapikan CSS responsif dan komponen agar pembaruan identitas visual tidak mengganggu alur pemesanan.
+* Mengembangkan alur pemesanan dari pencarian layanan dan pemilihan caregiver hingga sesi pemesanan tersimpan, konfirmasi pembayaran, dan ulasan.
+* Mengembalikan dropdown layanan agar pilihan dimuat dari database.
+* Memperbaiki formulir pencarian dan tampilan detail pemesanan.
+* Memperbarui kartu layanan dan kontrol pemesanan saat penyegaran visual.
+* Meningkatkan tata letak mobile pada katalog layanan pelanggan dan dashboard admin.
 
 ## Sorotan Teknis
-Pembersihan komponen dan tinjauan manual terhadap perubahan responsif menjaga alur pemesanan tetap berjalan saat identitas visual diperbarui.
+Portal pelanggan berbasis Laravel memuat pilihan layanan dari database dan mendukung alur pemesanan. Perubahan tata letak responsif mencakup katalog layanan, halaman pemesanan, dan dashboard admin.
