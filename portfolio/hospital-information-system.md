@@ -2,37 +2,47 @@
 title: "Hospital Information System (SIMRS)"
 title_id: "Sistem Informasi Rumah Sakit (SIMRS)"
 role: "Fullstack Web Dev"
-scope: "Generic master data registry and medical data validation"
-scope_id: "Registry data master generik dan medical data validation"
+scope: "Medical master data, pharmacy workflows, and interunit distribution"
+scope_id: "Data master medis, alur farmasi, dan distribusi antarunit"
 experience: "PT. Mobilus Interactive"
 platform: ["Web App"]
 tech_stack: ["PHP", "Laravel", "Inertia.js", "React", "TypeScript", "Git"]
 ---
 
 ## Overview
-Replaces an older procedural PHP system with a platform for medical master data, pharmacy, and claims integration. The system covers processes from registration to reporting.
+A hospital information system being migrated from a legacy application to Laravel. The system supports medical master data, pharmacy operations, and interunit distribution.
 
 ## Problem
-New master data entities and claim integrations needed consistent validation without duplicating entity-specific code.
+* Medical and pharmacy master data require consistent validation across different entities.
+* Legacy pharmacy workflows need to be migrated while preserving existing operational data.
+* Stock requests, issuance, and receipts need to remain coordinated across hospital units.
+* Pharmacy stock counts and reconciliation require consistent handling of physical stock and recorded balances.
 
 ## My Contributions
-* Designed the generic master data registry with unique name validation, automatic codes, localized messages, and restrictions on deleting records still in use.
-* Integrated the insurance claim flow through a read-only proxy with a feature flag, input validation, and response metadata forwarded to the interface.
-* Added feature tests to keep master data validation and the claim flow stable.
+* Improved medical and pharmacy master-data validation, including unique values, automatic codes, and localized validation messages.
+* Migrated interunit request, issuance, receipt, and stock mutation workflows for pharmacy and other hospital units.
+* Migrated pharmacy front-desk and sales workflows, including stock reservation and batch deduction.
+* Migrated stock opname and reconciliation workflows for pharmacy, warehouse, and satellite units.
+* Added routing and database tests for pharmacy workflows, and feature tests for master-data validation.
 
 ## Technical Highlights
-New entities are added through configuration. The claim flow and business rules were reviewed directly during implementation.
+Laravel controllers and repositories support pharmacy workflows against existing hospital data. Stock distribution separates reservation from physical batch deduction, while stock opname records count differences and reconciliation.
 
 ## Ringkasan
-Mengganti sistem PHP prosedural lama dengan platform untuk data master medis, farmasi, dan integrasi klaim. Sistem mencakup proses dari pendaftaran hingga pelaporan.
+Sistem informasi rumah sakit yang sedang dimigrasikan dari aplikasi lama ke Laravel. Sistem mendukung data master medis, operasional farmasi, dan distribusi antarunit.
 
 ## Masalah
-Entitas data master dan integrasi klaim baru memerlukan validasi yang konsisten tanpa menggandakan kode khusus per entitas.
+* Data master medis dan farmasi membutuhkan validasi yang konsisten pada berbagai jenis data.
+* Alur farmasi dari sistem lama perlu dimigrasikan dengan tetap mempertahankan data operasional yang ada.
+* Permintaan, pengeluaran, dan penerimaan stok perlu terkoordinasi antarunit rumah sakit.
+* Penghitungan dan rekonsiliasi stok farmasi membutuhkan penanganan yang konsisten antara stok fisik dan catatan sistem.
 
 ## Kontribusi Saya
-* Merancang registry data master generik dengan validasi nama unik, kode otomatis, pesan lokal, dan pembatasan penghapusan data yang masih digunakan.
-* Mengintegrasikan alur klaim asuransi melalui proxy read-only dengan feature flag, validasi input, dan penerusan metadata respons ke antarmuka.
-* Menambahkan pengujian fitur untuk menjaga validasi data master dan alur klaim tetap stabil.
+* Meningkatkan validasi data master medis dan farmasi, termasuk nilai unik, kode otomatis, dan pesan validasi berbahasa Indonesia.
+* Memigrasikan alur permintaan, pengeluaran, penerimaan, dan mutasi stok antarunit farmasi serta unit rumah sakit.
+* Memigrasikan alur front desk dan penjualan farmasi, termasuk reservasi stok dan pengurangan stok berdasarkan batch.
+* Memigrasikan alur stock opname dan rekonsiliasi untuk unit farmasi, gudang, dan satelit.
+* Menambahkan pengujian rute dan database untuk alur farmasi serta pengujian fitur untuk validasi data master.
 
 ## Sorotan Teknis
-Entitas baru ditambahkan melalui konfigurasi. Alur klaim dan aturan bisnis ditinjau langsung saat implementasi.
+Controller dan repository Laravel mendukung alur farmasi menggunakan data rumah sakit yang sudah ada. Distribusi stok memisahkan reservasi dari pengurangan stok fisik per batch, sedangkan stock opname mencatat selisih penghitungan dan rekonsiliasi.
