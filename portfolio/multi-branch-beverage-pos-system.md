@@ -2,37 +2,43 @@
 title: "Multi-Branch Beverage POS System (SPMC)"
 title_id: "Sistem POS Minuman Multi-Cabang (SPMC)"
 role: "Fullstack Web Dev"
-scope: "Cashier and multi-branch reporting modules"
-scope_id: "Modul kasir dan pelaporan multi-cabang"
-experience: "PT. Atlantic Aksa Group"
+scope: "Cashier, stock, transactions, and branch reporting"
+scope_id: "Kasir, stok, transaksi, dan laporan cabang"
+experience: "Professional work"
 platform: ["Web App"]
 tech_stack: ["PHP", "CodeIgniter 4", "JavaScript", "MySQL", "Bootstrap", "Git"]
 ---
 
 ## Overview
-A cashier system for a beverage shop chain with centralized sales and reporting across branches. Transaction data is available in one place instead of separate branch recaps.
+A web-based cashier system for a beverage shop chain. It supports sales, stock management, and reporting across branches.
 
 ## Problem
-Owners relied on manual recaps from each branch to see daily revenue and transactions.
+* Branch transactions and stock need to be recorded in a shared system.
+* Owners need access to sales and transaction summaries across branches.
+* Cashiers and administrators need interfaces suited to their daily workflows.
 
 ## My Contributions
-* Built the cashier and sales reporting module for multiple branches in one system.
-* Prepared a responsive view for daily revenue and transaction summaries.
-* Managed MySQL queries and data flows between branches to keep reports in sync.
+* Developed cashier and transaction workflows for branch operations.
+* Worked on stock management and transaction records.
+* Developed sales reports and summaries for monitoring branch activity.
+* Prepared responsive interfaces for cashier and administrator workflows.
 
 ## Technical Highlights
-Real-time reporting replaced manual branch recaps. Query and view changes were tracked in Git.
+The CodeIgniter 4 application connects cashier, stock, transaction, and reporting workflows through a shared MySQL database.
 
 ## Ringkasan
-Sistem kasir untuk jaringan toko minuman dengan penjualan dan pelaporan terpusat di banyak cabang. Data transaksi tersedia di satu tempat, bukan rekap terpisah per cabang.
+Sistem kasir berbasis web untuk jaringan toko minuman. Sistem mendukung penjualan, pengelolaan stok, dan pelaporan di berbagai cabang.
 
 ## Masalah
-Pemilik mengandalkan rekap manual dari setiap cabang untuk melihat pendapatan dan transaksi harian.
+* Transaksi dan stok cabang perlu dicatat dalam sistem yang sama.
+* Pemilik membutuhkan akses ke ringkasan penjualan dan transaksi antar-cabang.
+* Kasir dan admin membutuhkan antarmuka yang sesuai dengan pekerjaan harian mereka.
 
 ## Kontribusi Saya
-* Membangun modul kasir dan laporan penjualan untuk banyak cabang dalam satu sistem.
-* Menyiapkan tampilan responsif untuk pendapatan harian dan ringkasan transaksi.
-* Mengelola kueri MySQL dan alur data antarcabang agar laporan tetap sinkron.
+* Mengembangkan alur kasir dan transaksi untuk operasional cabang.
+* Mengerjakan pengelolaan stok dan catatan transaksi.
+* Mengembangkan laporan dan ringkasan penjualan untuk memantau aktivitas cabang.
+* Menyiapkan antarmuka responsif untuk alur kerja kasir dan admin.
 
 ## Sorotan Teknis
-Pelaporan waktu nyata menggantikan rekap manual per cabang. Perubahan kueri dan tampilan dicatat di Git.
+Aplikasi CodeIgniter 4 menghubungkan alur kasir, stok, transaksi, dan laporan melalui database MySQL.

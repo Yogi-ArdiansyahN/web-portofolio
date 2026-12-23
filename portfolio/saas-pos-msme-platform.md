@@ -2,37 +2,45 @@
 title: "SaaS POS System for MSMEs (SPSU)"
 title_id: "Sistem POS SaaS untuk UMKM (SPSU)"
 role: "Fullstack Web Dev"
-scope: "Cashier transaction flow and sales reports"
-scope_id: "Alur transaksi kasir dan laporan penjualan"
-experience: "PT. Atlantic Aksa Group"
+scope: "Cashier, branch management, stock mutation, and sales reports"
+scope_id: "Kasir, pengelolaan cabang, mutasi stok, dan laporan penjualan"
+experience: "Professional work"
 platform: ["Web App"]
 tech_stack: ["PHP", "CodeIgniter 4", "JavaScript", "jQuery", "MySQL", "Bootstrap", "Git"]
 ---
 
 ## Overview
-SaaS POS platform for MSMEs to manage sales and reporting for one or multiple branches. Owners can monitor transactions and sales summaries from a single interface.
+A SaaS POS platform for small businesses to manage cashier transactions, branches, stock, and sales reports through a web interface.
 
 ## Problem
-Branch data had to stay consistent from cashier input through to sales summaries.
+* Cashiers need to be assigned to the correct branch before processing transactions.
+* Stock transfers between branches need records that users can review.
+* Owners need sales reports that can be viewed and exported.
 
 ## My Contributions
-* Built the cashier transaction flow through to sales reports accessible by business owners.
-* Prepared a responsive admin interface with Bootstrap and jQuery for transaction input and branch monitoring.
-* Managed the MySQL schema and client-side integration.
+* Developed the cashier transaction flow and sales reporting interface.
+* Added validation for cashiers who have not been assigned to a branch.
+* Improved stock-transfer creation and added stock mutation history.
+* Fixed PDF report export formatting.
+* Prepared responsive interfaces for transaction input and branch monitoring.
 
 ## Technical Highlights
-The data flow runs from cashier transaction to sales report, with MySQL schema and client-side integration keeping branch data consistent.
+CodeIgniter 4 handles cashier, branch, stock, and reporting workflows. Validation checks branch assignment, while stock mutation history records transfers for review.
 
 ## Ringkasan
-Platform POS berbasis SaaS untuk UMKM mengelola penjualan dan pelaporan satu atau banyak cabang. Pemilik dapat memantau transaksi dan ringkasan penjualan dari satu antarmuka.
+Platform POS berbasis SaaS untuk usaha kecil yang mengelola transaksi kasir, cabang, stok, dan laporan penjualan melalui antarmuka web.
 
 ## Masalah
-Data cabang harus tetap konsisten mulai dari input kasir hingga ringkasan penjualan.
+* Kasir perlu ditempatkan pada cabang yang tepat sebelum memproses transaksi.
+* Perpindahan stok antar-cabang membutuhkan riwayat yang dapat ditinjau.
+* Pemilik membutuhkan laporan penjualan yang dapat dilihat dan diekspor.
 
 ## Kontribusi Saya
-* Membangun alur transaksi kasir hingga laporan penjualan yang dapat diakses pemilik usaha.
-* Menyiapkan antarmuka admin responsif dengan Bootstrap dan jQuery untuk input transaksi dan pemantauan cabang.
-* Mengelola skema MySQL dan integrasi sisi klien.
+* Mengembangkan alur transaksi kasir dan antarmuka laporan penjualan.
+* Menambahkan validasi untuk kasir yang belum ditempatkan pada cabang.
+* Memperbaiki pembuatan perpindahan stok dan menambahkan riwayat mutasi.
+* Memperbaiki format ekspor laporan PDF.
+* Menyiapkan antarmuka responsif untuk input transaksi dan pemantauan cabang.
 
 ## Sorotan Teknis
-Alur data berjalan dari transaksi kasir hingga laporan penjualan, dengan skema MySQL dan integrasi sisi klien yang menjaga konsistensi data cabang.
+CodeIgniter 4 menangani alur kasir, cabang, stok, dan laporan. Validasi memeriksa penempatan kasir, sementara riwayat mutasi mencatat perpindahan stok untuk ditinjau.
