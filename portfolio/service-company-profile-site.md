@@ -2,37 +2,41 @@
 title: "Service Company Profile Site (SPPJ)"
 title_id: "Situs Profil Perusahaan Jasa (SPPJ)"
 role: "Fullstack Web Dev"
-scope: "Profile pages and admin panel content"
-scope_id: "Halaman profil dan konten panel admin"
-experience: "PT. Atlantic Aksa Group"
+scope: "Company profile pages and content administration"
+scope_id: "Halaman profil perusahaan dan administrasi konten"
+experience: "Professional work"
 platform: ["Web App"]
 tech_stack: ["PHP", "CodeIgniter 4", "JavaScript", "MySQL", "Bootstrap", "Git"]
 ---
 
 ## Overview
-Company profile site with an admin panel for dynamic content changes. The company can update its profile, services, and promotional material without editing code.
+A company profile website with an administration panel for updating profile, service, and promotional content.
 
 ## Problem
-The company needed to update profile, services, and promotional material without code edits.
+* Company profile and service information need to be updated without editing application code.
+* Administrators need a way to manage text and images used on public pages.
+* Content changes need to be reflected in the website interface.
 
 ## My Contributions
-* Built company profile pages with content managed through the admin panel.
-* Connected interface components to MySQL so content changes appear on the site immediately.
-* Prepared the flow for managing text, images, and page structure in the CodeIgniter 4 backend.
+* Developed company profile pages with content managed through an administration panel.
+* Connected website components to stored content in MySQL.
+* Prepared backend flows for managing text, images, and page content with CodeIgniter 4.
 
 ## Technical Highlights
-The admin panel stores text, images, and page structure in MySQL, so edits appear on the site without editing code.
+The CodeIgniter 4 administration panel manages website content stored in MySQL. Public pages display the content maintained by administrators.
 
 ## Ringkasan
-Situs profil perusahaan dengan panel admin untuk perubahan konten secara dinamis. Perusahaan dapat memperbarui profil, layanan, dan materi promosi tanpa mengedit kode.
+Situs profil perusahaan dengan panel administrasi untuk memperbarui konten profil, layanan, dan materi promosi.
 
 ## Masalah
-Perusahaan perlu memperbarui profil, layanan, dan materi promosi tanpa mengedit kode.
+* Informasi profil dan layanan perusahaan perlu dapat diperbarui tanpa mengubah kode aplikasi.
+* Admin membutuhkan cara untuk mengelola teks dan gambar pada halaman publik.
+* Perubahan konten perlu ditampilkan pada antarmuka website.
 
 ## Kontribusi Saya
-* Membangun halaman profil perusahaan dengan konten yang dikelola melalui panel admin.
-* Menghubungkan komponen antarmuka ke MySQL agar perubahan konten langsung muncul di situs.
-* Menyiapkan alur pengelolaan teks, gambar, dan struktur halaman di backend CodeIgniter 4.
+* Mengembangkan halaman profil perusahaan dengan konten yang dikelola melalui panel administrasi.
+* Menghubungkan komponen website dengan konten yang tersimpan di MySQL.
+* Menyiapkan alur backend untuk pengelolaan teks, gambar, dan konten halaman menggunakan CodeIgniter 4.
 
 ## Sorotan Teknis
-Panel admin menyimpan teks, gambar, dan struktur halaman di MySQL, sehingga perubahan muncul di situs tanpa mengedit kode.
+Panel administrasi CodeIgniter 4 mengelola konten website yang tersimpan di MySQL. Halaman publik menampilkan konten yang diperbarui oleh admin.
